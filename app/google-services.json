@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "586367408379",
+    "project_id": "mipokedexelizalde",
+    "storage_bucket": "mipokedexelizalde.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:586367408379:android:29d083f03dfa3cdd9b385e",
+        "android_client_info": {
+          "package_name": "elizalde.chris.mipokedexelizalde"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAEJkkq7IdsoHyeMEHrI4-Dtbcf0uwIjts"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
